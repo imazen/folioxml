@@ -2,7 +2,7 @@
 
 # ---- Builder Stage ----
 # Use Maven with JDK 8 to build the project
-FROM maven:3.9-eclipse-temurin-8 AS builder
+FROM maven:3.10.0-eclipse-temurin-27 AS builder
 
 # Install wget and unzip (wget needed for data download)
 RUN apt-get update && apt-get install -y wget unzip && rm -rf /var/lib/apt/lists/*
