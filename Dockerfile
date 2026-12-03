@@ -34,7 +34,7 @@ RUN mvn clean package assembly:single -U -B -fae -DskipTests
 
 # ---- Final Stage ----
 # Use a slim JRE image
-FROM eclipse-temurin:8-jre
+FROM eclipse-temurin:24-jre
 
 # Redeclare ARGs for this stage
 # ARG APP_DIR=/app
